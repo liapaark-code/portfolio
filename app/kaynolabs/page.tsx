@@ -82,7 +82,7 @@ export default function KaynoLabsCaseStudy() {
         {/* ── TITLE + METADATA ── */}
         <section className="max-w-5xl mx-auto px-4 sm:px-8 pt-20 sm:pt-28 pb-8">
           <h1 className="text-2xl sm:text-4xl font-semibold tracking-tight text-black leading-tight mb-4 [text-wrap:balance]">
-            Earning a B2B buyer&rsquo;s trust in the first scroll, before a single logo exists to prove it
+            Building trust in an AI product through clearer communication and thoughtful design
           </h1>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-8 pt-8">
             <div>
@@ -115,9 +115,9 @@ export default function KaynoLabsCaseStudy() {
           <div className="rounded-2xl px-6 py-5 sm:px-8 flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6" style={{ background: "var(--card-blue)", border: "1px solid rgba(195, 208, 255, 0.4)" }}>
             <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#1D4ED8] shrink-0">TL;DR</span>
             <p className="text-[15px] text-gray-700 leading-relaxed">
-              Redesigned and shipped Douglass&rsquo;s homepage and Intelligence surface in weekly loops with
-              Kayno&rsquo;s founder and engineer: <strong className="text-black">60% less copy, receipts on every
-              claim, one system from promise to product.</strong>
+              Redesigned Douglass&rsquo;s homepage and Intelligence page with Kayno&rsquo;s founder and engineer,
+              through weekly feedback and iterations: <strong className="text-black">easier to understand,
+              integrations brought forward, and insights backed by real sources.</strong>
             </p>
           </div>
         </section>
@@ -148,10 +148,9 @@ export default function KaynoLabsCaseStudy() {
               exists?
             </h2>
             <p className="text-[15px] text-gray-600 leading-relaxed mt-6">
-              Kayno Labs was launching <strong className="text-black">Douglass</strong>, an AI that reads a company&rsquo;s
-              tools and answers questions with sources. My brief: redesign the homepage and design the Intelligence
-              page. Our answer: <strong className="text-black">an AI asked to be trusted must show its receipts, on
-              every surface.</strong>
+              Kayno Labs was preparing to launch <strong className="text-black">Douglass</strong>, an AI product that
+              connects a company&rsquo;s tools and answers questions using its data. I was responsible for redesigning
+              the homepage and designing the Intelligence page.
             </p>
           </div>
         </section>
@@ -162,10 +161,10 @@ export default function KaynoLabsCaseStudy() {
         {/* ── OUTCOME ── */}
         <section id="outcome" className="max-w-5xl mx-auto px-4 sm:px-8 py-24 border-t border-gray-100 scroll-mt-24">
           <p className="text-[11px] uppercase tracking-[0.14em] font-medium text-[#1D4ED8] mb-4">Outcome</p>
-          <h2 className="text-2xl font-semibold text-black mb-4">What the redesign moved: fewer words, more proof</h2>
+          <h2 className="text-2xl font-semibold text-black mb-4">A clearer message and a more transparent product experience</h2>
           <p className="text-[15px] text-gray-600 leading-relaxed max-w-xl mb-10">
-            Every change below carries a number. The redesign started as an audit: word counts, headline counts,
-            repetition maps, <Hl>benchmarked against the two clearest B2B sites in the space</Hl>.
+            I started by auditing the existing site, finding where the messaging repeated itself or hid important
+            information. The redesign made the product&rsquo;s capabilities more tangible and its value clearer.
           </p>
 
           <div className="flex flex-col sm:flex-row items-start divide-y sm:divide-y-0 sm:divide-x divide-gray-200">
@@ -192,19 +191,19 @@ export default function KaynoLabsCaseStudy() {
             <div>
               <p className="text-[11px] uppercase tracking-[0.14em] font-medium text-[#1D4ED8] mb-4">The Problem</p>
               <h2 className="text-2xl font-semibold text-black leading-snug">
-                A homepage that asked for trust and offered vibes
+                The original website didn&rsquo;t clearly communicate what Douglass could do
               </h2>
             </div>
             <div className="flex flex-col items-start pt-8 gap-6">
               <p className="text-[15px] text-gray-600 leading-relaxed">
-                The live site called Douglass <Hl>&ldquo;your new decision-making partner&rdquo;</Hl>, and never
-                showed a single answer. Abstract star graphics, an empty ask bar, zero named integrations, zero social
-                proof. The page asked visitors to hand an AI their CRM and email, <Hl>on vibes alone</Hl>.
+                The homepage called Douglass a <Hl>decision-making partner</Hl> but never showed an example of what
+                it could deliver. Abstract visuals and an empty search bar left visitors unsure how the AI worked or
+                what made it different.
               </p>
               <p className="text-[15px] text-gray-600 leading-relaxed">
-                Auditing my own v3 against Lemma and Corgi exposed the deeper tell: the page explained itself{" "}
-                <strong className="text-black">six times</strong> because it wasn&rsquo;t sure you believed it the
-                first time. Confident pages say each thing once.
+                The messaging also repeated the same ideas across sections, while key details about integrations and
+                capabilities were hard to find, which made the whole page{" "}
+                <strong className="text-black">harder to follow</strong>.
               </p>
             </div>
           </div>
@@ -245,13 +244,14 @@ export default function KaynoLabsCaseStudy() {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-16 gap-y-6 mb-10">
             <div>
               <p className="text-[11px] uppercase tracking-[0.14em] font-medium text-[#1D4ED8] mb-2">Process</p>
-              <h2 className="text-xl sm:text-2xl font-semibold text-black leading-snug [text-wrap:balance]">Four versions, two audits, one shipped page</h2>
+              <h2 className="text-xl sm:text-2xl font-semibold text-black leading-snug [text-wrap:balance]">Four iterations shaped by research, feedback, and collaboration</h2>
             </div>
             <div className="space-y-4">
               <p className="text-[15px] text-gray-600 leading-relaxed">
-                The redesign wasn&rsquo;t one pass; it was a loop. Weekly reviews with Kayno&rsquo;s founder set
-                direction, and a pair-review with their engineer shaped what could ship. <Hl>The hardest critiques in
-                this case study are ones I wrote against my own versions.</Hl>
+                I approached the redesign through several iterations rather than trying to solve everything in one
+                pass. I reviewed each version with Kayno&rsquo;s founder and worked with the engineer to keep the
+                designs shippable. <Hl>I also kept revisiting my own work, looking for places to simplify or
+                communicate more clearly.</Hl>
               </p>
             </div>
           </div>
@@ -259,8 +259,8 @@ export default function KaynoLabsCaseStudy() {
             {[
               { tag: "v1 · audited", title: "The live site", points: ["Three findings, annotated above", "Rebuild, not patch: the message was the problem"] },
               { tag: "v2 · rebuilt", title: "First redesign", points: ["Cohesive dark system, still no answer shown", "My own teardown became the direction doc"] },
-              { tag: "v3 · audited again", title: "The copy audit", points: ["870 words counted vs Lemma’s 180", "Audience grid cut; connectors took its slot"] },
-              { tag: "v4 · shipped", title: "The page above", points: ["380 words, receipts everywhere", "Wrote the engineering handoff"] },
+              { tag: "v3 · audited again", title: "The copy audit", points: ["870 words counted, more than the clearest sites I found", "Audience grid cut; integrations took its slot"] },
+              { tag: "v4 · shipped", title: "The page above", points: ["380 words, sources on every claim", "Wrote the engineering handoff"] },
             ].map((v, i) => (
               <div key={v.tag} className={`rounded-2xl p-6 border ${i === 3 ? "border-[#2ce5a2] bg-[#f2fdf8]" : "border-gray-200 bg-white"}`}>
                 <p className={`font-mono text-[11px] uppercase tracking-[0.14em] mb-3 ${i === 3 ? "text-[#0ea77a]" : "text-gray-400"}`}>{v.tag}</p>
@@ -283,10 +283,7 @@ export default function KaynoLabsCaseStudy() {
           <div className="rounded-[2rem] px-8 py-12 sm:px-14 sm:py-14 text-center mb-16" style={{ background: "var(--card-blue)", border: "1px solid var(--card-blue-border)" }}>
             <p className="text-[11px] uppercase tracking-[0.14em] font-medium text-[#1D4ED8] mb-5">The Homepage</p>
             <h2 className="text-2xl sm:text-3xl font-semibold text-black leading-snug [text-wrap:balance]">
-              Six changes, each with a reason and a receipt: <span className="hl-hover">show the answer</span>,{" "}
-              <span className="hl-hover">audit the message</span>, <span className="hl-hover">argue the problem</span>,{" "}
-              <span className="hl-hover">surface the moat</span>, <span className="hl-hover">connect it once</span>,{" "}
-              <span className="hl-hover">show&nbsp;the&nbsp;leash</span>.
+              Six design changes that made the product easier to understand
             </h2>
           </div>
 
@@ -294,19 +291,17 @@ export default function KaynoLabsCaseStudy() {
           <div id="h-answer" className="mb-32 scroll-mt-24">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-16 gap-y-6 mb-10">
               <div>
-                <p className="text-[11px] uppercase tracking-[0.14em] font-medium text-[#4d7a52] mb-2">Show, don&rsquo;t ask</p>
-                <h3 className="text-xl sm:text-2xl font-semibold text-black leading-snug [text-wrap:balance]">From an empty ask bar to an answer with receipts</h3>
+                <p className="text-[11px] uppercase tracking-[0.14em] font-medium text-[#4d7a52] mb-2">Show, don&rsquo;t just describe</p>
+                <h3 className="text-xl sm:text-2xl font-semibold text-black leading-snug [text-wrap:balance]">Showing the product instead of just describing it</h3>
               </div>
               <div className="space-y-4">
                 <p className="text-[15px] text-gray-600 leading-relaxed">
-                  Every AI landing page shows a chat box. Douglass&rsquo;s differentiator is the <Hl>answer</Hl>{" "}
-                  (sourced, confident, structured), and the old page never rendered one. The new hero resolves a real
-                  question into <Hl>+18% repeat revenue, $4,200 overdue</Hl>: source chips, confidence dot, receipts.
+                  The original hero had an empty search bar but didn&rsquo;t show what Douglass could actually do. I
+                  rebuilt it around an <Hl>example AI answer</Hl>, with the business insight, its sources, and a
+                  confidence indicator.
                 </p>
                 <p className="text-[15px] text-gray-600 leading-relaxed">
-                  <strong className="text-black">Why:</strong> designed around one rendered answer because claims
-                  can&rsquo;t out-argue proof. The &ldquo;just a chat wrapper&rdquo; skeptic converts on receipts,
-                  never on copy.
+                  This gave visitors an immediate understanding of what interacting with Douglass could look like.
                 </p>
               </div>
             </div>
@@ -322,18 +317,16 @@ export default function KaynoLabsCaseStudy() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-16 gap-y-6 mb-10">
               <div>
                 <p className="text-[11px] uppercase tracking-[0.14em] font-medium text-[#4d7a52] mb-2">Audit, then design</p>
-                <h3 className="text-xl sm:text-2xl font-semibold text-black leading-snug [text-wrap:balance]">A copy audit and two competitor teardowns, so one message could land</h3>
+                <h3 className="text-xl sm:text-2xl font-semibold text-black leading-snug [text-wrap:balance]">Simplifying the messaging through an audit</h3>
               </div>
               <div className="space-y-4">
                 <p className="text-[15px] text-gray-600 leading-relaxed">
-                  The site said what Douglass was six different ways, so it never landed once. Before touching pixels
-                  I audited the page like an outsider: <Hl>counted every word, headline, and repeated claim</Hl>, then
-                  tore down <Hl>Lemma and Corgi</Hl> to extract the mechanics behind their clarity.
+                  The site described Douglass in several different ways, so its main value was hard to pin down. Before
+                  redesigning anything, I <Hl>audited the copy</Hl> and looked at two competitor sites to see how they
+                  communicated their products.
                 </p>
                 <p className="text-[15px] text-gray-600 leading-relaxed">
-                  <strong className="text-black">Why:</strong> designed audit-first because you can&rsquo;t fix a
-                  message you haven&rsquo;t measured. The audit turned &ldquo;make it cleaner&rdquo; into{" "}
-                  <Hl>numbered directives</Hl> and made every cut defensible to the founder.
+                  This helped me identify repetitive messaging and prioritize the information that mattered most.
                 </p>
               </div>
             </div>
@@ -344,7 +337,7 @@ export default function KaynoLabsCaseStudy() {
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-8">
                 {[
                   { num: "01", title: "Count everything", points: ["870 words, 9 headlines, 6 theses", "Tool logos appearing 5 times", "The message problem, quantified"] },
-                  { num: "02", title: "Benchmark the clearest", points: ["Lemma: ~180 words, one thesis", "Corgi: ~420 words, proof-dense", "Mechanics, not vibes"] },
+                  { num: "02", title: "Benchmark the clearest", points: ["Clearest site: ~180 words, one thesis", "Second site: ~420 words, proof-dense", "Studied the mechanics"] },
                   { num: "03", title: "Convert to rules", points: ["12 numbered directives", "One metaphor, four-color budget", "Mono voice, figure furniture"] },
                   { num: "04", title: "Sweep and verify", points: ["6 metaphors → 1, 9 H2s → 6", "4 repeated promises → 1", "Recounted to confirm"] },
                 ].map((step) => (
@@ -369,18 +362,17 @@ export default function KaynoLabsCaseStudy() {
           <div id="h-story" className="mb-32 scroll-mt-24">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-16 gap-y-6 mb-10">
               <div>
-                <p className="text-[11px] uppercase tracking-[0.14em] font-medium text-[#4d7a52] mb-2">Argue, don&rsquo;t state</p>
-                <h3 className="text-xl sm:text-2xl font-semibold text-black leading-snug [text-wrap:balance]">From a claim you read to an argument you scroll</h3>
+                <p className="text-[11px] uppercase tracking-[0.14em] font-medium text-[#4d7a52] mb-2">Make it visual</p>
+                <h3 className="text-xl sm:text-2xl font-semibold text-black leading-snug [text-wrap:balance]">Making the problem easier to understand visually</h3>
               </div>
               <div className="space-y-4">
                 <p className="text-[15px] text-gray-600 leading-relaxed">
-                  <Hl>&ldquo;Your data isn&rsquo;t missing. It&rsquo;s in nine different tools.&rdquo;</Hl> The problem
-                  section became pinned scrollytelling: your tools orbit scattered → they link to the brain, one by one →{" "}
-                  <Hl>&ldquo;LINKED · NOTHING MOVED.&rdquo;</Hl>
+                  I rebuilt the problem section as a <Hl>scroll-based interaction</Hl>. Instead of explaining that
+                  business data is scattered across tools, the animation shows those tools connecting to one central
+                  system.
                 </p>
                 <p className="text-[15px] text-gray-600 leading-relaxed">
-                  <strong className="text-black">Why:</strong> staged it across scroll because an argument you
-                  experience outlasts one you read. It also absorbed two redundant logo walls into a single beat.
+                  It makes the product&rsquo;s value easier to grasp without extra paragraphs of copy.
                 </p>
               </div>
             </div>
@@ -399,18 +391,15 @@ export default function KaynoLabsCaseStudy() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-16 gap-y-6 mb-10">
               <div>
                 <p className="text-[11px] uppercase tracking-[0.14em] font-medium text-[#4d7a52] mb-2">Surface the moat</p>
-                <h3 className="text-xl sm:text-2xl font-semibold text-black leading-snug [text-wrap:balance]">24 connectors, rescued from a buried FAQ answer</h3>
+                <h3 className="text-xl sm:text-2xl font-semibold text-black leading-snug [text-wrap:balance]">Bringing integrations forward</h3>
               </div>
               <div className="space-y-4">
                 <p className="text-[15px] text-gray-600 leading-relaxed">
-                  The brief named 25 connectors. The old page showed <Hl>zero</Hl>: decorative icons, plus one
-                  sentence buried in FAQ 3. The audit&rsquo;s biggest finding became the biggest addition:{" "}
-                  <Hl>24 real tiles in 4 categories</Hl>, closed by the trust line <Hl>&ldquo;Read-only by default.&rdquo;</Hl>
+                  Integrations were buried in an FAQ, even though they&rsquo;re a key consideration for buyers. I
+                  brought <Hl>24 of them into a dedicated section</Hl>, organized across four categories.
                 </p>
                 <p className="text-[15px] text-gray-600 leading-relaxed">
-                  <strong className="text-black">Why:</strong> promoted connectors because &ldquo;does it work with
-                  my stack?&rdquo; is the buyer&rsquo;s first unspoken question, and the FAQ was the most expensive
-                  place to hide the answer.
+                  I also made it clear that Douglass is read-only by default, so people know how it handles their data.
                 </p>
               </div>
             </div>
@@ -429,18 +418,16 @@ export default function KaynoLabsCaseStudy() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-16 gap-y-6 mb-10">
               <div>
                 <p className="text-[11px] uppercase tracking-[0.14em] font-medium text-[#4d7a52] mb-2">Connect it once</p>
-                <h3 className="text-xl sm:text-2xl font-semibold text-black leading-snug [text-wrap:balance]">From a feature grid to three steps that end in an answer</h3>
+                <h3 className="text-xl sm:text-2xl font-semibold text-black leading-snug [text-wrap:balance]">Connecting features into one experience</h3>
               </div>
               <div className="space-y-4">
                 <p className="text-[15px] text-gray-600 leading-relaxed">
-                  The old page sold capabilities: four generic feature cards and a logo marquee, with no story
-                  connecting them. The redesign tells one sequence instead: <Hl>connect your tools, it learns your
-                  world, ask in plain English</Hl>, with &ldquo;read-only by default&rdquo; doing the reassuring.
+                  The original feature section showed capabilities as separate cards, with no sense of how they fit
+                  together. I reworked it into <Hl>three steps</Hl>: connect your tools, let Douglass learn your
+                  business, and ask questions in plain English.
                 </p>
                 <p className="text-[15px] text-gray-600 leading-relaxed">
-                  <strong className="text-black">Why:</strong> designed it as a sequence because a feature list asks
-                  for belief. <Hl>A path that ends in an answer</Hl> shows what happens after you click connect,
-                  which is where the fear lives.
+                  This helped explain the product experience from setup to the final answer.
                 </p>
               </div>
             </div>
@@ -457,18 +444,16 @@ export default function KaynoLabsCaseStudy() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-16 gap-y-6 mb-10">
               <div>
                 <p className="text-[11px] uppercase tracking-[0.14em] font-medium text-[#4d7a52] mb-2">Show the leash</p>
-                <h3 className="text-xl sm:text-2xl font-semibold text-black leading-snug [text-wrap:balance]">Selling AI agents by leading with what they can&rsquo;t do</h3>
+                <h3 className="text-xl sm:text-2xl font-semibold text-black leading-snug [text-wrap:balance]">Communicating user control over AI agents</h3>
               </div>
               <div className="space-y-4">
                 <p className="text-[15px] text-gray-600 leading-relaxed">
-                  Agents that draft emails from your data are the scariest promise on the page, so the copy leads with the
-                  leash: <Hl>&ldquo;Nothing goes out without you.&rdquo;</Hl> The section&rsquo;s animation ends on the
-                  payoff artifact: a drafted Monday update, <Hl>held for review</Hl>.
+                  Agents raise real questions about control, especially when they can draft emails from your data. I
+                  designed this section to show the user stays in charge, with the line:{" "}
+                  <Hl>&ldquo;Nothing goes out without you.&rdquo;</Hl>
                 </p>
                 <p className="text-[15px] text-gray-600 leading-relaxed">
-                  <strong className="text-black">Why:</strong> the held-for-review pattern came out of a founder
-                  conversation about agent risk. Control is the whole trust argument, so it earned its own full-width
-                  section instead of a bento tile.
+                  The accompanying animation shows a drafted Monday update waiting for user review before anything is sent.
                 </p>
               </div>
             </div>
@@ -487,15 +472,11 @@ export default function KaynoLabsCaseStudy() {
           <div className="rounded-[2rem] px-8 py-12 sm:px-14 sm:py-14 text-center mb-16" style={{ background: "var(--card-blue)", border: "1px solid var(--card-blue-border)" }}>
             <p className="text-[11px] uppercase tracking-[0.14em] font-medium text-[#1D4ED8] mb-5">The Intelligence Page</p>
             <h2 className="text-2xl sm:text-3xl font-semibold text-black leading-snug [text-wrap:balance]">
-              The product surface itself: every insight card shows its{" "}
-              <span className="hl-hover">summary<span className="hl-tip">headline with the number in it</span></span>,{" "}
-              <span className="hl-hover">sources<span className="hl-tip">chips naming the tools it read</span></span>, and a{" "}
-              <span className="hl-hover">clear action<span className="hl-tip">save · dismiss · follow up</span></span>{" "}
-              without expanding.
+              Bringing the same clarity and consistency into the product
             </h2>
             <p className="text-[15px] text-gray-600 leading-relaxed mt-6">
-              The brief&rsquo;s acceptance criteria, taken literally, then held to the same standard as the
-              homepage: <strong className="text-black">receipts on every claim.</strong>
+              The Intelligence page had a different goal from the homepage. It needed to feel like a working product,
+              not another landing page, while <strong className="text-black">making each insight easy to read and judge.</strong>
             </p>
           </div>
 
@@ -504,19 +485,15 @@ export default function KaynoLabsCaseStudy() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-16 gap-y-6 mb-10">
               <div>
                 <p className="text-[11px] uppercase tracking-[0.14em] font-medium text-[#4d7a52] mb-2">Tool, not landing page</p>
-                <h3 className="text-xl sm:text-2xl font-semibold text-black leading-snug [text-wrap:balance]">Un-marketing the header: 380px of ceremony &rarr; a working surface</h3>
+                <h3 className="text-xl sm:text-2xl font-semibold text-black leading-snug [text-wrap:balance]">Designing a more functional header</h3>
               </div>
               <div className="space-y-4">
                 <p className="text-[15px] text-gray-600 leading-relaxed">
-                  v2 opened with 380 pixels of centered ceremony before the first insight.{" "}
-                  <Hl>Centered stacks are the #1 &ldquo;AI-built dashboard&rdquo; tell.</Hl> v4 compresses it to a
-                  left-aligned working band: <Hl>&ldquo;Good morning, Maya&rdquo;</Hl>, five things worth knowing, and
-                  the ask bar on the feed&rsquo;s own grid.
+                  My earlier version opened with a large centered intro before any insights. I made it a{" "}
+                  <Hl>compact, left-aligned header</Hl> that leads straight into the day&rsquo;s insights and the ask bar.
                 </p>
                 <p className="text-[15px] text-gray-600 leading-relaxed">
-                  <strong className="text-black">Why:</strong> designed it left-aligned after trying a slimmer
-                  centered version first; anything centered still read as marketing. A daily tool should surface its
-                  first insight in one glance, not one scroll.
+                  That let users reach useful information without scrolling past an intro first.
                 </p>
               </div>
             </div>
@@ -533,19 +510,16 @@ export default function KaynoLabsCaseStudy() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-16 gap-y-6 mb-10">
               <div>
                 <p className="text-[11px] uppercase tracking-[0.14em] font-medium text-[#4d7a52] mb-2">Judge without expanding</p>
-                <h3 className="text-xl sm:text-2xl font-semibold text-black leading-snug [text-wrap:balance]">An insight card that earns belief in one glance</h3>
+                <h3 className="text-xl sm:text-2xl font-semibold text-black leading-snug [text-wrap:balance]">Creating a consistent insight card structure</h3>
               </div>
               <div className="space-y-4">
                 <p className="text-[15px] text-gray-600 leading-relaxed">
-                  One anatomy, every card: category &middot; type &middot; time &rarr;{" "}
-                  <Hl>headline with the number in it</Hl> &rarr; one-line teaser &rarr; the <Hl>receipts row</Hl> of
-                  source chips, confidence, save / dismiss / follow&nbsp;up. Confidence went from a 20px dashboard ring to
-                  a <Hl>7px micro-dot with a lowercase mono label</Hl>.
+                  I gave every card the <Hl>same structure</Hl>: category, timestamp, headline, short description,
+                  sources, and a confidence indicator, with options to save, dismiss, or follow up.
                 </p>
                 <p className="text-[15px] text-gray-600 leading-relaxed">
-                  <strong className="text-black">Why:</strong> designed to the acceptance criteria: &ldquo;judge each
-                  card without expanding it.&rdquo; So the trust signals live in the card&rsquo;s last 24 pixels, not
-                  in the detail view.
+                  I simplified the confidence indicator from a large dashboard ring to a small dot and label, so it
+                  stayed readable without competing with the insight.
                 </p>
               </div>
             </div>
@@ -565,18 +539,16 @@ export default function KaynoLabsCaseStudy() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-16 gap-y-6 mb-10">
               <div>
                 <p className="text-[11px] uppercase tracking-[0.14em] font-medium text-[#4d7a52] mb-2">Budget every treatment</p>
-                <h3 className="text-xl sm:text-2xl font-semibold text-black leading-snug [text-wrap:balance]">15 type sizes &rarr; 6, six glows &rarr; two: craft as arithmetic</h3>
+                <h3 className="text-xl sm:text-2xl font-semibold text-black leading-snug [text-wrap:balance]">Simplifying the visual system</h3>
               </div>
               <div className="space-y-4">
                 <p className="text-[15px] text-gray-600 leading-relaxed">
-                  The craft pass was <Hl>subtraction with numbers</Hl>. Every treatment got a budget and spent it once:
-                  glow means <em>unread</em>, amber means <em>attention</em>, one gradient phrase per page. The
-                  character stayed; the spending got capped.
+                  In the refinement pass, I cut the type system from <Hl>15 sizes to 6</Hl> and limited glow effects
+                  and gradients. I wanted each visual treatment to carry meaning instead of decoration: glow means{" "}
+                  <em>unread</em>, amber means <em>attention</em>.
                 </p>
                 <p className="text-[15px] text-gray-600 leading-relaxed">
-                  <strong className="text-black">Why:</strong> if a color isn&rsquo;t carrying meaning, it&rsquo;s noise.
-                  And because the budgets are rules, not styles, <Hl>one edit updates the system, not thirty
-                  screens</Hl>: that&rsquo;s what makes the design system maintainable after I hand it off.
+                  These changes also made the design system easier to maintain and apply consistently.
                 </p>
               </div>
             </div>
@@ -614,16 +586,17 @@ export default function KaynoLabsCaseStudy() {
         {/* ── DESIGN DECISIONS ── */}
         <section id="decisions" className="max-w-5xl mx-auto px-4 sm:px-8 py-24 border-t border-gray-100 scroll-mt-24">
           <p className="text-[11px] uppercase tracking-[0.14em] font-medium text-[#1D4ED8] mb-4">Design Decisions</p>
-          <h2 className="text-2xl font-semibold text-black mb-14">Cutting my own work before the client could</h2>
+          <h2 className="text-2xl font-semibold text-black mb-14">Reviewing my own work before sharing it</h2>
 
           {/* Decision 1 - benchmark audit */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-12 items-center mb-20">
             <div>
-              <h3 className="text-xl sm:text-2xl font-semibold text-black mb-4">I tore down v2 like an outsider</h3>
+              <h3 className="text-xl sm:text-2xl font-semibold text-black mb-4">Reviewing my second version like an outsider</h3>
               <p className="text-[15px] text-gray-600 leading-relaxed">
-                Before anyone reviewed my work, I wrote the review: teardowns of <Hl>Lemma (discipline)</Hl> and{" "}
-                <Hl>Corgi (clarity)</Hl>, converted into 12 directives the redesign simply executed. Seniority you
-                don&rsquo;t have yet can be <Hl>borrowed, systematically</Hl>.
+                Before sharing my work, I reviewed it myself. I studied <Hl>two of the clearest sites</Hl> I could
+                find, turned what I learned into a set of specific directives, and used those to guide the redesign.
+                Studying strong examples closely helped me make more confident decisions, even without years of
+                experience.
               </p>
             </div>
             <div className="rounded-2xl p-8" style={{ background: "var(--card-blue)", border: "1px solid var(--card-blue-border)" }}>
@@ -631,8 +604,8 @@ export default function KaynoLabsCaseStudy() {
               <div className="space-y-3">
                 {[
                   ["Douglass v3", "870 words", "6 theses, 0 proof"],
-                  ["Lemma", "~180 words", "1 thesis, YC badge"],
-                  ["Corgi", "~420 words", "1 thesis, 13 logos"],
+                  ["Clearest site", "~180 words", "1 thesis"],
+                  ["Second site", "~420 words", "proof-dense"],
                 ].map(([site, words, note]) => (
                   <div key={site} className="flex items-center justify-between gap-3 text-sm">
                     <span className={site === "Douglass v3" ? "font-semibold text-black" : "text-gray-600"}>{site}</span>
@@ -648,11 +621,12 @@ export default function KaynoLabsCaseStudy() {
           {/* Decision 2 - the cut */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-12 items-center">
             <div>
-              <h3 className="text-xl sm:text-2xl font-semibold text-black mb-4">The audience grid died so connectors could live</h3>
+              <h3 className="text-xl sm:text-2xl font-semibold text-black mb-4">Removing the audience section to make room for integrations</h3>
               <p className="text-[15px] text-gray-600 leading-relaxed">
-                Four cards (freelancers, marketers, small businesses, growing teams) that together described{" "}
-                <Hl>everyone, and therefore no one</Hl>. Its slot went to the section with actual information density.
-                Same lesson as Blumiin&rsquo;s Q&amp;A tab: <Hl>subtraction is a first-class move</Hl>.
+                The original page had four audience cards (freelancers, marketers, small businesses, growing teams)
+                that described <Hl>almost everyone, and so said very little</Hl>. I gave that space to integrations
+                instead, which carried more useful information. A reminder that cutting things is a real design
+                decision, not a last resort.
               </p>
             </div>
             <div className="rounded-2xl p-6" style={{ background: "var(--card-blue)", border: "1px solid var(--card-blue-border)" }}>
