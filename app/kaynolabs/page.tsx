@@ -6,7 +6,6 @@ import ProgressRail, { type RailSection } from "../components/ProgressRail";
 import BeforeAfter from "./BeforeAfter";
 import AuditExhibit from "./AuditExhibit";
 import LiveDemo from "./LiveDemo";
-import NdaGate from "./NdaGate";
 
 const RAIL: RailSection[] = [
   {
@@ -157,8 +156,8 @@ export default function KaynoLabsCaseStudy() {
           </div>
         </section>
 
-        {/* ── LOCKED (NDA) ── everything from Outcome onward ── */}
-        <NdaGate rail={<ProgressRail sections={RAIL} />} password="bunny">
+        {/* ── Outcome onward (NDA gate removed) ── */}
+        <ProgressRail sections={RAIL} />
 
         {/* ── OUTCOME ── */}
         <section id="outcome" className="max-w-5xl mx-auto px-4 sm:px-8 py-24 border-t border-gray-100 scroll-mt-24">
@@ -675,35 +674,32 @@ export default function KaynoLabsCaseStudy() {
             <div className="rounded-2xl px-10 py-10 space-y-8">
               {[
                 {
-                  title: "Saying “it feels off” wasn’t enough",
+                  title: "I learned to explain my design decisions",
                   body: (
                     <>
-                      For most of this project I defended my choices with things like &ldquo;this feels cluttered&rdquo;
-                      or &ldquo;this reads long.&rdquo; That never really convinced anyone, including me. The second I
-                      started <Hl>counting</Hl> the words on a page, the taps it took to get an answer, the options in
-                      a menu, every cut I made became something I could actually explain instead of just a hunch.
+                      I used to rely on phrases like “this feels cluttered” or “this reads too long.” As I started
+                      <Hl> counting words, steps, and menu options</Hl>, I became better at explaining why something
+                      needed to change instead of relying on instinct alone.
                     </>
                   ),
                 },
                 {
-                  title: "I didn’t need years of experience to be rigorous",
+                  title: "I didn’t need years of experience to make good decisions",
                   body: (
                     <>
-                      I was worried I didn&rsquo;t have the judgment to make big calls yet. So I did the next best
-                      thing: I studied the clearest work I could find and wrote down <Hl>why it actually worked</Hl>,
-                      the specific moves and not just the vibe, then kept that as a checklist I came back to. Copying
-                      the thinking instead of the look was honestly the fastest I&rsquo;ve grown.
+                      I sometimes doubted whether I had enough experience to make bigger design calls. Studying
+                      products that worked well helped me understand what made them effective. I started focusing on
+                      <Hl> the thinking behind good design</Hl>, not just how it looked.
                     </>
                   ),
                 },
                 {
-                  title: "The landing page and the product are the same thing",
+                  title: "The landing page and product are one experience",
                   body: (
                     <>
-                      I used to think of them as two separate jobs. Building both taught me they&rsquo;re really one
-                      system. When the answer card looks and works the exact same way on the homepage and inside the
-                      product, <Hl>what you promise and what you deliver line up</Hl>, and that&rsquo;s what makes
-                      people trust it before you can show them a single number.
+                      I used to treat them as separate tasks. Working on both helped me see how much consistency
+                      matters. When the same answer card works across the homepage and product,
+                      <Hl> the experience feels more connected</Hl>, and users know what to expect.
                     </>
                   ),
                 },
@@ -747,8 +743,6 @@ export default function KaynoLabsCaseStudy() {
             <span className="text-lg transition-transform duration-300 group-hover:translate-x-1">→</span>
           </a>
         </div>
-
-        </NdaGate>
 
         {/* ── FOOTER ── */}
         <Footer />

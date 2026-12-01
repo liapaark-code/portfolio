@@ -594,16 +594,27 @@ export default function Home() {
                 {/* Life, lately */}
                 <div>
                   <p className="text-[11px] uppercase tracking-[0.16em] font-semibold text-[#8b8fe8] mb-4">Life, lately</p>
-                  <div className="flex gap-3 overflow-x-auto pb-2" style={{ scrollbarWidth: "none" }}>
+                  <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 pb-12 max-w-[560px]">
                     {[
-                      { src: "/images/about/gangeung.webp", alt: "Gangeung beach" },
-                      { src: "/images/about/areum.webp", alt: "Areum the dog" },
-                      { src: "/images/about/painting.webp", alt: "Painting" },
-                      { src: "/images/about/pullman.webp", alt: "Pullman fields" },
-                      { src: "/images/about/matcha.webp", alt: "Matcha" },
-                    ].map(({ src, alt }) => (
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img key={src} src={src} alt={alt} loading="lazy" className="shrink-0 h-40 w-auto rounded-2xl object-cover" />
+                      { src: "/images/about/gangeung.webp", alt: "Gangeung beach", caption: "Summer mornings back home on Gangneung beach" },
+                      { src: "/images/about/areum.webp", alt: "Areum the dog", caption: "Areum, my favorite little troublemaker" },
+                      { src: "/images/about/painting.webp", alt: "Painting", caption: "A canvas I’ve been slowly chipping away at" },
+                      { src: "/images/about/pullman.webp", alt: "Pullman fields", caption: "Golden hour out in the Pullman fields" },
+                      { src: "/images/about/matcha.webp", alt: "Matcha", caption: "The matcha that fuels every design sprint" },
+                    ].map(({ src, alt, caption }, i) => (
+                      <div key={src} className="group relative">
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img
+                          src={src}
+                          alt={alt}
+                          loading="lazy"
+                          className={`w-full aspect-[4/5] rounded-2xl object-cover shadow-[0_12px_34px_-18px_rgba(0,0,0,0.45)] transition-transform duration-300 ease-out group-hover:scale-[1.05] ${i % 2 === 0 ? "group-hover:-rotate-2" : "group-hover:rotate-2"}`}
+                        />
+                        {/* Caption pops up just below the photo, in your blue */}
+                        <div className="pointer-events-none absolute top-full left-1/2 z-20 mt-2 -translate-x-1/2 -translate-y-1 opacity-0 transition-all duration-200 ease-out group-hover:translate-y-0 group-hover:opacity-100">
+                          <span className="block w-max max-w-[180px] whitespace-normal rounded-lg bg-[#1D4ED8] px-2.5 py-1.5 text-center text-[11px] font-medium leading-snug text-white shadow-[0_8px_20px_-8px_rgba(30,64,175,0.6)]">{caption}</span>
+                        </div>
+                      </div>
                     ))}
                   </div>
                 </div>
