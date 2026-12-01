@@ -122,14 +122,16 @@ export default function KaynoLabsCaseStudy() {
           </div>
         </section>
 
-        {/* ── HERO - looping cover animation ── */}
+        {/* ── HERO - cover mockup ── */}
         <section className="max-w-5xl mx-auto px-4 sm:px-8 pb-0 border-t border-gray-200 pt-8">
-          <div className="w-full aspect-[16/10] rounded-2xl overflow-hidden bg-[#07080c]">
-            <CoverVideo
-              src="/videos/kaynolabs-cover.mp4"
-              poster="/images/kaynolabs/cover-poster.webp"
-              label="Douglass homepage in a browser window, with the answer card, agent draft, and connector pills floating around it"
-              className="w-full h-full object-cover"
+          <div className="w-full rounded-2xl overflow-hidden bg-[#07080c]">
+            <Image
+              src="/images/kaynolabs/kayno-mock.png"
+              alt="Douglass homepage mockup with the answer card, agent draft, and connector pills floating around it"
+              width={6006}
+              height={1836}
+              priority
+              className="w-full h-auto"
             />
           </div>
         </section>
